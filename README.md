@@ -13,7 +13,7 @@ Developed and deployed the official website for an e-learning platform, focusing
 
 ## 🛠 Tech Stack
 
-* **Frontend:** Next.js (React)
+* **Frontend:** Next.js 
 * **Styling:** Tailwind CSS
 * **Backend (Forms):** Google Apps Script (Web API)
 * **Database:** Google Sheets
@@ -26,20 +26,16 @@ www.certedacademia.com
 ## 📸 Screenshots
 
 ### Homepage
+<p align="center">
+  <img src="./homepage.png" width="60%"/>
+</p>
 
-![Homepage](./homepage.png)
-
-### About Section
-
-![About](./aboutpage.png)
-
-### Features 
-
-![Features](./featurespage.png)
-
-### Blogs
-
-![Blog](./blogpage.png)
+### Features Overview
+<p align="center">
+  <img src="./aboutpage.png" width="30%"/>
+  <img src="./featurespage.png" width="30%"/>
+  <img src="./blogpage.png" width="30%"/>
+</p>
 
 ## ⚠️ Note
 

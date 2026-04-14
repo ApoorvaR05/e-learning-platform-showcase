@@ -29,13 +29,17 @@ www.certedacademia.com
 
 ![Homepage](./homepage.png)
 
-### Courses Section
+### About Section
 
-![Courses](./courses.png)
+![About](./aboutpage.png)
 
-### Features / Dashboard
+### Features 
 
-![Features](./dashboard.png)
+![Features](./featurespage.png)
+
+### Blogs
+
+![Blog](./blogpage.png)
 
 ## ⚠️ Note
 
